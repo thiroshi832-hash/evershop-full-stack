@@ -26,7 +26,7 @@
 EverShop is an open‑source ecommerce framework with NodeJS. It provides comprehensive features to build and start selling online. Customization and flexibility are two of the main characteristics that make EverShop what it is so you can extend your e-commerce feature with custom extensions and themes.
 >>>>>>> 297162a7 (docs: remove extra spaces)
 
-## GraphQL Based and Dynamic Layout
+## GraphQL Query For Server Side Props
 
 ```javascript
 import React from 'react';
@@ -39,10 +39,7 @@ export default function NewArrival({ products }) {
     </div>
 }
 
-export const layout = {
-  areaId: 'content',
-  sortOrder: 5
-}
+// The GraphQL query result will be passed to the page component as props
 
 export const query = `
   query NewArrival {
