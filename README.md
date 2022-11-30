@@ -9,7 +9,7 @@
 =======
 >>>>>>> 73d08070 (Update README.md)
 <p align="center">
-  <h1 align="center">Lightweight, modular, extendable React ecommerce platform.</h1>
+  <h1 align="center">Highly Extendable React E-commerce Platform.</h1>
 </p>
 <p align="center">
     <a href="https://evershop.io/docs/development/getting-started/introduction">Documentation</a>
