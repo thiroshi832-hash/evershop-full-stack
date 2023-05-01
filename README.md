@@ -37,6 +37,10 @@
 EverShop is an open‑source ecommerce framework with NodeJS. It provides comprehensive features to build and start selling online. Customization and flexibility are two of the main characteristics that make EverShop what it is so you can extend your e-commerce feature with custom extensions and themes.
 >>>>>>> 297162a7 (docs: remove extra spaces)
 
+<p align="center">
+<img alt="EverShop" width="950" src="https://raw.githubusercontent.com/evershopcommerce/evershop/dev/.github/images/banner.png"/>
+</p>
+
 ## Introduction
 
 EverShop is a GraphQL Based and React ecommerce platform with essential commerce features. Built with React, modular and fully customizable.
